@@ -1,0 +1,104 @@
+/* TaskInput.css — Styles for the add-task input section */
+
+.task-input-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 28px;
+}
+
+.task-input-section h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+/* The row that holds the text field + button */
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+/* The text input field */
+.task-input {
+  flex: 1;               /* take up all remaining space */
+  padding: 12px 16px;
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Highlight input when focused (user clicked it) */
+.task-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.task-input::placeholder {
+  color: var(--text-muted);
+}
+
+/* The "Add Task" button */
+.add-btn {
+  padding: 12px 20px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+  white-space: nowrap;
+}
+
+.add-btn:hover {
+  background: #9585fa;
+  box-shadow: 0 4px 16px var(--accent-glow);
+}
+
+/* Slight press-down effect when clicked */
+.add-btn:active {
+  transform: scale(0.97);
+}
+
+/* Second row: priority selector + category input */
+.input-extras {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Shared style for select and extra text input */
+.priority-select,
+.category-input {
+  flex: 1;
+  padding: 9px 12px;
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 0.2s;
+  cursor: pointer;
+}
+
+.priority-select:focus,
+.category-input:focus {
+  border-color: var(--accent);
+}
+
+/* Fix arrow color in dark select dropdowns */
+.priority-select option {
+  background: var(--surface-2);
+}

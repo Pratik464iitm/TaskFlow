@@ -1,0 +1,67 @@
+/* index.css — Global base styles & CSS reset */
+
+/* Import a beautiful Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap');
+
+/* ===========================
+   CSS RESET
+   Removes browser default spacing/styling
+=========================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===========================
+   GLOBAL VARIABLES
+   Change colors here to retheme the whole app!
+=========================== */
+:root {
+  --bg:          #0f0f13;
+  --surface:     #1a1a24;
+  --surface-2:   #22222f;
+  --border:      #2e2e3e;
+  --accent:      #7c6af7;
+  --accent-glow: rgba(124, 106, 247, 0.25);
+  --green:       #3ecf8e;
+  --red:         #f76a6a;
+  --text:        #e8e8f0;
+  --text-muted:  #7a7a9a;
+  --radius:      12px;
+  --radius-lg:   20px;
+  --shadow:      0 4px 24px rgba(0,0,0,0.4);
+}
+
+/* ===========================
+   BASE HTML STYLES
+=========================== */
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Make images responsive by default */
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Remove default list styling */
+ul, ol {
+  list-style: none;
+}
+
+/* Make buttons inherit font by default */
+button, input, textarea {
+  font-family: inherit;
+}
